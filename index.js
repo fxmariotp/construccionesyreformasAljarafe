@@ -158,12 +158,55 @@ document.addEventListener("DOMContentLoaded", () => {
     calculateBudget();
   }
 
+  /* ==========================================================================
+     INTEGRACIÓN LOCAL DEL CRM (PERSISTENCIA DE LEADS)
+     ========================================================================== */
+  const saveLead = (leadData) => {
+    try {
+      const leads = JSON.parse(localStorage.getItem("aljarafe_leads") || "[]");
+      const newLead = {
+        id: 'LEAD-' + Math.floor(1000 + Math.random() * 9000),
+        date: new Date().toISOString(),
+        status: 'Nuevo', // Nuevo, Contactado, Visita Agendada, Presupuesto Aceptado, Rechazado
+        notes: '',
+        ...leadData
+      };
+      leads.unshift(newLead);
+      localStorage.setItem("aljarafe_leads", JSON.stringify(leads));
+      console.log("Lead guardado con éxito:", newLead);
+    } catch (e) {
+      console.error("Error al guardar lead en LocalStorage:", e);
+    }
+  };
+
   // Envío del formulario
   if (budgetForm) {
     budgetForm.addEventListener("submit", (e) => {
       e.preventDefault();
       
-      // Aquí se conectaría la API de envío de correo en producción.
+      const nameVal = document.getElementById("name").value.trim();
+      const phoneVal = document.getElementById("phone").value.trim();
+      const emailVal = document.getElementById("email").value.trim();
+      const typeVal = reformaType.value;
+      const sizeVal = parseInt(sizeSlider.value);
+      const commentsVal = document.getElementById("comments").value.trim();
+      
+      // Calcular estimación
+      const formula = budgetFormulas[typeVal] || budgetFormulas.integral;
+      const total = formula.base + (sizeVal * formula.multiplier);
+      
+      // Guardar lead
+      saveLead({
+        name: nameVal,
+        phone: phoneVal,
+        email: emailVal,
+        type: typeVal,
+        size: sizeVal,
+        price: total,
+        comments: commentsVal,
+        source: "Calculadora"
+      });
+      
       // Simulamos envío y mostramos feedback de éxito.
       formFields.style.opacity = "0";
       setTimeout(() => {
@@ -392,6 +435,18 @@ document.addEventListener("DOMContentLoaded", () => {
       await botReply(`Para una **${typeText}** de **${m2} m²**, el presupuesto estimado es de aproximadamente **${formattedPrice}**.`);
       await botReply(`Un técnico de **Construcciones y Reformas Aljarafe** se pondrá en contacto contigo al **${chatState.data.phone}** en menos de 24 horas para darte un asesoramiento y presupuesto final exacto sin compromiso. ¡Muchas gracias, ${chatState.data.name}!`);
       
+      // Guardar lead desde el chatbot
+      saveLead({
+        name: chatState.data.name,
+        phone: chatState.data.phone,
+        email: "",
+        type: type,
+        size: m2,
+        price: total,
+        comments: "Presupuesto calculado desde el Asistente Virtual",
+        source: "Chatbot"
+      });
+      
       // Rellenar dinámicamente el formulario real de la web
       const nameInput = document.getElementById("name");
       const phoneInput = document.getElementById("phone");
@@ -424,6 +479,19 @@ document.addEventListener("DOMContentLoaded", () => {
     else if (step === "call_phone") {
       chatState.data.phone = userText;
       chatState.step = "finished";
+      
+      // Guardar lead desde el chatbot (solicitud de llamada)
+      saveLead({
+        name: chatState.data.name,
+        phone: chatState.data.phone,
+        email: "",
+        type: "integral",
+        size: 0,
+        price: 0,
+        comments: "Solicitud de llamada directa desde el Asistente Virtual",
+        source: "Chatbot"
+      });
+
       await botReply("¡Perfecto! Hemos registrado tu solicitud de llamada.");
       await botReply(`Un especialista de nuestro equipo te llamará al **${chatState.data.phone}** en las próximas horas laborables. ¡Muchas gracias!`);
       
@@ -448,6 +516,19 @@ document.addEventListener("DOMContentLoaded", () => {
     else if (step === "question_contact") {
       chatState.data.contact = userText;
       chatState.step = "finished";
+      
+      // Guardar lead desde el chatbot (consulta o pregunta)
+      saveLead({
+        name: "Consulta Virtual",
+        phone: userText.includes("@") ? "" : userText,
+        email: userText.includes("@") ? userText : "",
+        type: "integral",
+        size: 0,
+        price: 0,
+        comments: `Pregunta: "${chatState.data.question}"`,
+        source: "Chatbot"
+      });
+
       await botReply("¡Recibido! Procesando tu consulta...");
       await botReply(`Nos pondremos en contacto contigo a través de **${chatState.data.contact}** lo antes posible para responder a tu duda. ¡Gracias por escribirnos!`);
       

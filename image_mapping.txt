@@ -1,0 +1,12 @@
+Mapeo de Imágenes de Google Sites CDN en el HTML:
+
+=== Archivo: Construcciones y reformas Aljarafe.html ===
+
+=== Archivo: Construcciones y reformas Aljarafe servicios.html ===
+Imagen #1:
+  CDN URL: https://lh3.googleusercontent.com/sitesv/AA5AbUD5qcv7NL9jLw8pkbP0W1rnLoUWzQCLqNub27g7L9xTRGWfC3W98IU...
+  Contexto: Servicios | Llave en mano | Contacto
+
+
+=== Archivo: Construcciones y reformas Aljarafe - Llave en mano.html ===
+

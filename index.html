@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construcciones y Reformas Aljarafe | Reformas Integrales en Sevilla</title>
+    <meta name="description" content="Especialistas en reformas integrales de viviendas y locales en Sevilla y el Aljarafe. Proyectos llave en mano, reformas de baños, cocinas y construcción.">
+    
+    <!-- Icono de pestaña (favicon) -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+         MENÚ DE NAVEGACIÓN (NAVBAR)
+         ========================================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <img src="assets/logo.png" alt="Logo Construcciones y Reformas Aljarafe">
+                <span>Reformas Aljarafe</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Inicio</a></li>
+                    <li><a href="#proceso" class="nav-link">Cómo Trabajamos</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#llave-en-mano" class="nav-link">Llave en Mano</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         HERO SCROLL REVEAL (ANTES / DESPUÉS)
+         ========================================================================== -->
+    <section class="hero-scroll-container" id="home">
+        <div class="hero-sticky-wrapper">
+            <!-- Imagen del Después (Renovada - Fondo) -->
+            <div class="hero-image hero-after"></div>
+            
+            <!-- Imagen del Antes (Antigua - Capa recortada por clip-path) -->
+            <div class="hero-image hero-before"></div>
+            
+            <!-- Línea divisora del barrido visual -->
+            <div class="reveal-divider"></div>
+            
+            <!-- Texto y CTA del Hero -->
+            <div class="hero-content">
+                <h1 class="hero-title">CONSTRUCCIONES Y REFORMAS ALJARAFE</h1>
+                <p class="hero-subtitle">Transformamos espacios antiguos en hogares premium y modernos. Reformas integrales sin sorpresas en Sevilla.</p>
+                <a href="#contacto" class="btn-primary">Pide tu Presupuesto Gratis</a>
+            </div>
+            
+            <!-- Indicador animado de scroll -->
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span>DESLIZA PARA REFORMAR</span>
+                <div class="mouse">
+                    <span class="mouse-wheel"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN PROCESO DE TRABAJO (TRES PASOS)
+         ========================================================================== -->
+    <section class="section-padding" id="proceso">
+        <div class="container">
+            <h2 class="section-title">Tu Proyecto, Nuestra Misión</h2>
+            <p class="section-subtitle">Planificamos y ejecutamos tu obra de principio a fin de manera honesta, cumpliendo plazos y garantizando la máxima calidad.</p>
+            
+            <div class="process-grid">
+                <!-- Paso 1 -->
+                <div class="process-card">
+                    <div class="process-step">01</div>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3>1. Escuchamos tu idea</h3>
+                    <p>Queremos conocerte y entender qué necesitas. Visitamos el lugar, te asesoramos con honestidad y resolvemos todas tus dudas iniciales sin ningún compromiso.</p>
+                </div>
+                
+                <!-- Paso 2 -->
+                <div class="process-card">
+                    <div class="process-step">02</div>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3>2. Planificamos al detalle</h3>
+                    <p>Creamos una propuesta clara y realista, con planos, materiales, tiempos y presupuestos cerrados. Nos ocupamos de los trámites, licencias y coordinación.</p>
+                </div>
+                
+                <!-- Paso 3 -->
+                <div class="process-card">
+                    <div class="process-step">03</div>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-trowel-bricks"></i>
+                    </div>
+                    <h3>3. Ejecutamos con compromiso</h3>
+                    <p>Cumplimos estrictamente los plazos y te mantenemos informado en todo momento. Entregamos todo impecable y limpio, listo para que lo disfrutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         BENTO GRID DE SERVICIOS
+         ========================================================================== -->
+    <section class="section-padding" style="background-color: var(--bg-primary);" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="section-subtitle">Soluciones profesionales en construcción y restauración, con acabados excelentes en toda Sevilla y el Aljarafe.</p>
+            
+            <div class="bento-grid">
+                <!-- 1. Proyectos Integrales (Grande) -->
+                <div class="bento-card bento-w2 bento-h2">
+                    <div class="bento-img" style="background-image: url('assets/servicios/proyectos-integrales.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+                        <h3>Proyectos Integrales</h3>
+                        <p class="bento-desc">Asesoramiento completo de obra nueva o restauración. Incluye arquitecto para planos y licencias, diseño de interiores, elección de materiales y ejecución técnica.</p>
+                    </div>
+                </div>
+                
+                <!-- 2. Reformas de Lujo -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/reformas-lujo.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-gem"></i></div>
+                        <h3>Reformas de Lujo</h3>
+                        <p class="bento-desc">Proyectos personalizados para hogares exclusivos. Diseño de interiores, paisajismo y elección de materiales de alta gama.</p>
+                    </div>
+                </div>
+                
+                <!-- 3. Cocinas -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/reformas-cocina.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+                        <h3>Cocinas Modernas</h3>
+                        <p class="bento-desc">Disponemos de precios competitivos y convenios con marcas líderes para que tengas la cocina que sueñas al mejor coste.</p>
+                    </div>
+                </div>
+                
+                <!-- 4. Baños -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/reformas-banos.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-shower"></i></div>
+                        <h3>Baños de Diseño</h3>
+                        <p class="bento-desc">Cambios de bañera por ducha, reformas completas de baños, solución a averías y acabados modernos y duraderos.</p>
+                    </div>
+                </div>
+                
+                <!-- 5. Oficinas -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/reformas-oficinas.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>Oficinas y Espacios</h3>
+                        <p class="bento-desc">Reformas integrales corporativas: falsos techos, suelo técnico, climatización, mamparas y redes eléctricas.</p>
+                    </div>
+                </div>
+                
+                <!-- 6. Pintura y Decoración (Grande) -->
+                <div class="bento-card bento-w2">
+                    <div class="bento-img" style="background-image: url('assets/servicios/pintura.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                        <h3>Pintura de Fachadas e Interiores</h3>
+                        <p class="bento-desc">Expertos en acabados de pintura decorativa interior y preparación de superficies. Pintado de fachadas exteriores con materiales de alta resistencia a la intemperie y garantía de durabilidad.</p>
+                    </div>
+                </div>
+                
+                <!-- 7. Locales y Naves -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/reformas-locales-naves.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-warehouse"></i></div>
+                        <h3>Locales y Naves</h3>
+                        <p class="bento-desc">Ejecución y adecuación comercial con presupuestos y plazos de entrega cerrados para que abras tu negocio a tiempo.</p>
+                    </div>
+                </div>
+                
+                <!-- 8. Piscinas -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/piscinas.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-water-ladder"></i></div>
+                        <h3>Piscinas</h3>
+                        <p class="bento-desc">Construcción y rehabilitación de piscinas de hormigón gunitado. Diseños integrados en el jardín con depuradoras modernas.</p>
+                    </div>
+                </div>
+                
+                <!-- 9. Electricidad -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/electricidad.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Electricidad Autorizada</h3>
+                        <p class="bento-desc">Instalaciones eléctricas de baja tensión en viviendas, comercios y comunidades de propietarios. Boletines y reparaciones.</p>
+                    </div>
+                </div>
+                
+                <!-- 10. Fontanería -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/fontaneria.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+                        <h3>Fontanería y Calefacción</h3>
+                        <p class="bento-desc">Sustitución de tuberías, griferías y saneamiento general. Materiales certificados y eficiencia asegurada en cada obra.</p>
+                    </div>
+                </div>
+                
+                <!-- 11. Exteriores -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/exteriores.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-tree"></i></div>
+                        <h3>Exteriores y Terrazas</h3>
+                        <p class="bento-desc">Estudios de paisajismo, pavimentos exteriores, pérgolas, y adecuación de áticos para convertirlos en espacios únicos.</p>
+                    </div>
+                </div>
+                
+                <!-- 12. Interiorismo -->
+                <div class="bento-card">
+                    <div class="bento-img" style="background-image: url('assets/servicios/interiorismo-decoracion.jpg');"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="fa-solid fa-couch"></i></div>
+                        <h3>Interiorismo</h3>
+                        <p class="bento-desc">Diseño de distribución, iluminación y mobiliario para conseguir un espacio funcional, acogedor y de revista.</p>
+                    </div>
+                </div>
+                
+                <!-- 13. CTA Bento Grid (Grande) -->
+                <div class="bento-card bento-w2 bento-cta">
+                    <div class="bento-content">
+                        <h3>¿Tienes una reforma en mente?</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 20px;">Calcula una estimación del coste de tu obra al instante.</p>
+                        <a href="#contacto" class="btn-primary">Calcular Presupuesto <i class="fa-solid fa-calculator" style="margin-left: 8px;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN LLAVE EN MANO
+         ========================================================================== -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);" id="llave-en-mano">
+        <div class="container">
+            <div class="showcase-container">
+                <!-- Contenido Informativo -->
+                <div class="showcase-content">
+                    <h2 style="font-size: 2.8rem; margin-bottom: 12px; font-weight: 800;">Especialistas en Llave en Mano</h2>
+                    <p class="text-gold" style="font-family: var(--font-title); font-size: 1.15rem; font-weight: 600; margin-bottom: 24px;">Una reforma sin estrés, directa para disfrutar.</p>
+                    
+                    <p>En <strong>Construcciones y Reformas Aljarafe</strong>, diseñamos una experiencia integral donde tú no tienes que preocuparte por nada. Nos encargamos del proyecto técnico, licencias urbanísticas, materiales y acabados de diseño, supervisando cada fase hasta la entrega final.</p>
+                    
+                    <ul class="showcase-features">
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Cero Estrés:</strong> Nos encargamos de coordinar todos los gremios.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Gestión de Licencias:</strong> Tramitamos permisos y planos ante el ayuntamiento.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Materiales de Calidad:</strong> Garantizamos acabados excelentes y duraderos.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Plazos Cerrados:</strong> Firma y fecha de finalización por contrato.</li>
+                    </ul>
+                    
+                    <a href="#contacto" class="btn-primary">Saber Más sobre Llave en Mano</a>
+                </div>
+                
+                <!-- Galería Bento de Obras -->
+                <div class="showcase-gallery">
+                    <!-- Foto principal grande -->
+                    <div class="gallery-item gallery-large">
+                        <img src="assets/llave-en-mano/llave-en-mano-1.jpg" alt="Reforma Llave en Mano Aljarafe 1">
+                    </div>
+                    <!-- Foto secundaria 1 -->
+                    <div class="gallery-item">
+                        <img src="assets/llave-en-mano/llave-en-mano-2.jpg" alt="Reforma Llave en Mano Aljarafe 2">
+                    </div>
+                    <!-- Foto secundaria 2 -->
+                    <div class="gallery-item">
+                        <img src="assets/llave-en-mano/llave-en-mano-3.jpg" alt="Reforma Llave en Mano Aljarafe 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         CALCULADORA & FORMULARIO DE PRESUPUESTO
+         ========================================================================== -->
+    <section class="section-padding" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Solicita tu Presupuesto</h2>
+            <p class="section-subtitle">Estima el coste de tu reforma al instante rellenando los datos del configurador interactivo.</p>
+            
+            <div class="contact-wrapper">
+                <!-- Formulario Calculadora -->
+                <div class="calculator-section">
+                    <h3>Calculadora de Reforma</h3>
+                    <p>Selecciona las características de tu obra para ver un coste estimado orientativo.</p>
+                    
+                    <form id="budget-form">
+                        <!-- Éxito al enviar -->
+                        <div class="form-success-message" id="success-msg">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <h4>¡Solicitud Recibida!</h4>
+                            <p>Hemos recibido tus datos correctamente. Nos pondremos en contacto contigo en menos de 24 horas para concertar una visita y darte un presupuesto exacto sin compromiso.</p>
+                        </div>
+                        
+                        <div class="form-fields" id="form-fields">
+                            <div class="form-grid">
+                                <!-- Nombre -->
+                                <div class="form-group">
+                                    <label for="name">Nombre</label>
+                                    <input type="text" id="name" placeholder="Tu nombre" required>
+                                </div>
+                                
+                                <!-- Teléfono -->
+                                <div class="form-group">
+                                    <label for="phone">Teléfono</label>
+                                    <input type="tel" id="phone" placeholder="Tu teléfono" required>
+                                </div>
+                                
+                                <!-- Correo -->
+                                <div class="form-group form-span-2">
+                                    <label for="email">Correo Electrónico</label>
+                                    <input type="email" id="email" placeholder="Tu correo electrónico" required>
+                                </div>
+                                
+                                <!-- Tipo de Reforma -->
+                                <div class="form-group">
+                                    <label for="reforma-type">Tipo de Reforma</label>
+                                    <select id="reforma-type" required>
+                                        <option value="integral">Reforma Integral</option>
+                                        <option value="cocina">Reforma de Cocina</option>
+                                        <option value="bano">Reforma de Baño</option>
+                                        <option value="oficina">Local o Oficina</option>
+                                        <option value="piscina">Piscina o Exterior</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Deslizador Metros Cuadrados -->
+                                <div class="form-group">
+                                    <label for="size-slider">Metros Cuadrados (m²)</label>
+                                    <div class="range-slider-wrapper">
+                                        <input type="range" id="size-slider" class="range-slider" min="10" max="250" value="80">
+                                        <div class="range-slider-value">
+                                            <span>m² seleccionados:</span>
+                                            <span id="slider-value" class="text-gold">80 m²</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Comentarios -->
+                                <div class="form-group form-span-2">
+                                    <label for="comments">Detalles Adicionales (Opcional)</label>
+                                    <textarea id="comments" rows="3" placeholder="Cuéntanos más sobre lo que quieres hacer..."></textarea>
+                                </div>
+                            </div>
+                            
+                            <!-- Estimación interactiva -->
+                            <div class="estimate-box">
+                                <span class="estimate-label">Presupuesto Estimado:</span>
+                                <span class="estimate-price" id="estimate-price">~ 44.000 €</span>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary" style="width: 100%;">Enviar Solicitud de Presupuesto</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Datos de contacto corporativos -->
+                <div class="info-section">
+                    <div class="info-cards">
+                        <!-- Teléfono -->
+                        <div class="info-item">
+                            <div class="info-item-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-item-content">
+                                <h4>Teléfono Directo</h4>
+                                <p><a href="tel:+34647348943" class="hover-gold">647 34 89 43</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Correo -->
+                        <div class="info-item">
+                            <div class="info-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-item-content">
+                                <h4>Correo Electrónico</h4>
+                                <p><a href="mailto:info@construccionesyreformasaljarafe.com" class="hover-gold">info@construccionesyreformasaljarafe.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Dirección -->
+                        <div class="info-item">
+                            <div class="info-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-item-content">
+                                <h4>Nuestra Oficina</h4>
+                                <p>Calle Manufactura nº2, 1ºD<br>Polígono Industrial PISA<br>41927 Mairena del Aljarafe, Sevilla</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Google Maps incrustado -->
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3170.8252222165084!2d-6.046186484693998!3d37.34664797984025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126c6d2c4187f5%3A0x1d7c3bc5e90ea2e2!2sCalle%20Manufactura%2C%202%2C%2041927%20Mairena%20del%20Aljarafe%2C%20Sevilla!5e0!3m2!1ses!2ses!4v1680000000000!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         PIE DE PÁGINA (FOOTER)
+         ========================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.png" alt="Logo Construcciones y Reformas Aljarafe">
+                    <span>Construcciones y Reformas Aljarafe</span>
+                </div>
+                
+                <div class="social-links">
+                    <a href="http://www.instagram.com/reformas_obras_aljarafe" class="social-link" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="tel:+34647348943" class="social-link" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+                    <a href="mailto:info@construccionesyreformasaljarafe.com" class="social-link" aria-label="Enviar correo"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Construcciones y Reformas Aljarafe. Todos los derechos reservados. Rediseño Web Premium.</p>
+                <p>Mairena del Aljarafe, Sevilla.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="index.js"></script>
+</body>
+</html>

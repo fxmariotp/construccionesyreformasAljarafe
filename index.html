@@ -462,6 +462,54 @@
         </div>
     </footer>
 
+    <!-- ==========================================================================
+         CHATBOT FLOTANTE INTERACTIVO (ALJARAFEBOT)
+         ========================================================================== -->
+    <!-- Burbuja flotante -->
+    <div class="chat-bubble" id="chat-bubble" aria-label="Abrir asistente virtual">
+        <div class="chat-bubble-glow"></div>
+        <i class="fa-solid fa-comments"></i>
+        <span class="chat-badge">¡Estima tu obra!</span>
+    </div>
+
+    <!-- Ventana de Chat -->
+    <div class="chat-window" id="chat-window">
+        <!-- Cabecera del chat -->
+        <div class="chat-header">
+            <div class="chat-bot-info">
+                <div class="chat-avatar">
+                    <img src="assets/logo.png" alt="Avatar AljarafeBot">
+                    <span class="chat-status-dot"></span>
+                </div>
+                <div>
+                    <h4>AljarafeBot</h4>
+                    <span class="chat-status-text">Asistente Virtual • En línea</span>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chat-close-btn" aria-label="Cerrar chat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Cuerpo del chat con mensajes -->
+        <div class="chat-messages" id="chat-messages">
+            <!-- Los mensajes se cargarán dinámicamente mediante JS -->
+        </div>
+
+        <!-- Opciones rápidas de respuesta -->
+        <div class="chat-options-container" id="chat-options">
+            <!-- Las respuestas rápidas se inyectarán aquí dinámicamente -->
+        </div>
+
+        <!-- Pie de entrada de texto -->
+        <form class="chat-input-area" id="chat-input-form">
+            <input type="text" id="chat-user-input" placeholder="Escribe un mensaje..." autocomplete="off">
+            <button type="submit" class="chat-send-btn" id="chat-send-btn" aria-label="Enviar mensaje">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+
     <!-- Custom JS -->
     <script src="index.js"></script>
 </body>
